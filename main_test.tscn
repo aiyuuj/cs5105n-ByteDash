@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://d3m1x7hpvh80c"]
+
+[ext_resource type="PackedScene" uid="uid://uj7k25sneuj1" path="res://player.tscn" id="1_54b8x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nl5p8"]
+size = Vector2(3000, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cdo20"]
+size = Vector2(40, 60)
+
+[node name="Main" type="Node2D" unique_id=975691383]
+
+[node name="Player" parent="." unique_id=770190861 instance=ExtResource("1_54b8x")]
+position = Vector2(215, 47)
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=17224678]
+position = Vector2(1000, 400)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=95142702]
+shape = SubResource("RectangleShape2D_nl5p8")
+
+[node name="ColorRect" type="ColorRect" parent="Floor" unique_id=1935405978]
+offset_left = -1500.0
+offset_top = -20.0
+offset_right = 1500.0
+offset_bottom = 20.0
+color = Color(0, 0.7735114, 0.27681318, 1)
+
+[node name="Obstacle" type="StaticBody2D" parent="." unique_id=1915446968]
+position = Vector2(600, 350)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacle" unique_id=1040664488]
+shape = SubResource("RectangleShape2D_cdo20")
+
+[node name="ColorRect" type="ColorRect" parent="Obstacle" unique_id=720831730]
+offset_left = -20.0
+offset_top = -30.0
+offset_right = 20.0
+offset_bottom = 30.0
+color = Color(1, 0, 0, 1)

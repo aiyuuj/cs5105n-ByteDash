@@ -6,10 +6,10 @@
 [node name="Node2D" type="Node2D" unique_id=920929177]
 
 [node name="FreeNatureBackgroundsPixelArt3" type="Sprite2D" parent="." unique_id=2101876102]
-position = Vector2(-1, 1)
+position = Vector2(-58, -12)
 texture = ExtResource("1_0e48y")
 
 [node name="Sprite2D" type="Sprite2D" parent="FreeNatureBackgroundsPixelArt3" unique_id=143493716]
-position = Vector2(359, 203)
+position = Vector2(468, 136)
 scale = Vector2(0.39, 0.324)
 texture = ExtResource("2_epypp")

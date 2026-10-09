@@ -52,7 +52,16 @@ git push -u origin main
 
 ### Week 2 — \[Title]
 
-*(To be added)*
+**Core mechanic:** The player auto-runs and jumps to dodge obstacles.
+
+**What I did:**
+- Mapped a `jump` action (Space) in the Input Map.
+- Built a Player scene using `CharacterBody2D` with gravity, auto-run and jump.
+- Added a floor and an obstacle as `StaticBody2D` nodes with collision shapes.
+- Juice: squash-and-stretch tween on the sprite when landing.
+- Playtested and tuned speed, gravity and jump height until the jump felt responsive.
+
+**Issues encountered:** The player fell through the floor because its collision shape was offset from the sprite. Fixed by resetting the shape's position to 0,0. The jump also didn't register until I bound a key to the `jump` action in the Input Map.
 
 ### Week 3 — \[Title]
 
@@ -89,4 +98,3 @@ git push -u origin main
 ├── screenshots/
 └── README.md
 ```
-
