@@ -50,7 +50,7 @@ git push -u origin main
 
 \---
 
-### Week 2 — \[Title]
+### Week 2 — \Gameplay Mechanics & Game Feel
 
 **Core mechanic:** The player auto-runs and jumps to dodge obstacles.
 
