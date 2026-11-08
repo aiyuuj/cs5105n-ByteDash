@@ -63,9 +63,31 @@ git push -u origin main
 
 **Issues encountered:** The player fell through the floor because its collision shape was offset from the sprite. Fixed by resetting the shape's position to 0,0. The jump also didn't register until I bound a key to the `jump` action in the Input Map.
 
-### Week 3 — \[Title]
+### Week 3 — Level Design
 
-*(To be added)*
+**What I did:**
+
+- Built the ground for both levels with a `TileMapLayer` and a custom tileset that has a physics layer.
+- Hazards are red spike `Area2D` scenes that restart the level; falling into a gap also restarts it.
+- Added a goal flag that loads the next level with `change_scene_to_file`.
+- Shrunk the player to 32x32 to match the tile grid and added a follow camera.
+
+**Difficulty curve:**
+
+| | Level 1 (teach) | Level 2 (test) |
+|---|---|---|
+| Gaps | one 4-tile gap | a 5-tile gap and a 4-tile gap |
+| Spikes | two single spikes, far apart | single and double spikes, closer together |
+
+**Readability:** Hazards are red triangles with a white outline, while safe ground is green and brown with a flat top. Danger is distinguishable by shape as well as color, and the gold flag marks the goal.
+
+**Inclusive design reflection:** I used simple shapes and a high-contrast palette with no culturally specific symbols, and avoided stereotypes so players of any background or color vision can read the level at a glance.
+
+**Evidence:**
+
+![Level 1](screenshots/week3-level1.png)
+
+![Level 2](screenshots/week3-level2.png)
 
 ### Week 4 — \[Title]
 

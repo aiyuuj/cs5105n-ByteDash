@@ -1,0 +1,47 @@
+[gd_scene format=4 uid="uid://btjfwxn5gde4k"]
+
+[ext_resource type="Texture2D" uid="uid://bgswfdi723w8n" path="res://tileset.png" id="1_xdadj"]
+[ext_resource type="PackedScene" uid="uid://uj7k25sneuj1" path="res://player.tscn" id="2_1y8me"]
+[ext_resource type="PackedScene" uid="uid://cc1owercyqid" path="res://goal.tscn" id="3_n7ypv"]
+[ext_resource type="PackedScene" uid="uid://di447cd8na30p" path="res://spike.tscn" id="4_1y8me"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5hph3"]
+texture = ExtResource("1_xdadj")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSet" id="TileSet_emg6i"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+sources/1 = SubResource("TileSetAtlasSource_5hph3")
+
+[node name="Level2" type="Node2D" unique_id=1985818956]
+
+[node name="Ground" type="TileMapLayer" parent="." unique_id=556486738]
+tile_map_data = PackedByteArray("AAAAAAoAAQAAAAAAAAABAAoAAQAAAAAAAAACAAoAAQAAAAAAAAADAAoAAQAAAAAAAAAEAAoAAQAAAAAAAAAFAAoAAQAAAAAAAAAGAAoAAQAAAAAAAAAHAAoAAQAAAAAAAAAIAAoAAQAAAAAAAAAJAAoAAQAAAAAAAAAKAAoAAQAAAAAAAAALAAoAAQAAAAAAAAAMAAoAAQAAAAAAAAANAAoAAQAAAAAAAAAOAAoAAQAAAAAAAAAPAAoAAQAAAAAAAAAQAAoAAQAAAAAAAAARAAoAAQAAAAAAAAASAAoAAQAAAAAAAAATAAoAAQAAAAAAAAAZAAoAAQAAAAAAAAAaAAoAAQAAAAAAAAAbAAoAAQAAAAAAAAAcAAoAAQAAAAAAAAAdAAoAAQAAAAAAAAAeAAoAAQAAAAAAAAAfAAoAAQAAAAAAAAAgAAoAAQAAAAAAAAAhAAoAAQAAAAAAAAAiAAoAAQAAAAAAAAAjAAoAAQAAAAAAAAAkAAoAAQAAAAAAAAAlAAoAAQAAAAAAAAAqAAoAAQAAAAAAAAArAAoAAQAAAAAAAAAsAAoAAQAAAAAAAAAtAAoAAQAAAAAAAAAuAAoAAQAAAAAAAAAvAAoAAQAAAAAAAAAwAAoAAQAAAAAAAAAxAAoAAQAAAAAAAAAyAAoAAQAAAAAAAAAzAAoAAQAAAAAAAAA0AAoAAQAAAAAAAAA1AAoAAQAAAAAAAAA2AAoAAQAAAAAAAAA3AAoAAQAAAAAAAAA4AAoAAQAAAAAAAAA5AAoAAQAAAAAAAAA6AAoAAQAAAAAAAAA7AAoAAQAAAAAAAAA=")
+tile_set = SubResource("TileSet_emg6i")
+
+[node name="Player" parent="." unique_id=770190861 instance=ExtResource("2_1y8me")]
+position = Vector2(64, 288)
+
+[node name="Goal" parent="." unique_id=933286008 instance=ExtResource("3_n7ypv")]
+position = Vector2(1800, 288)
+next_scene = "uid://bo64j6alspul3"
+
+[node name="Spike" parent="." unique_id=783921927 instance=ExtResource("4_1y8me")]
+position = Vector2(400, 304)
+
+[node name="Spike2" parent="." unique_id=1271677719 instance=ExtResource("4_1y8me")]
+position = Vector2(432, 304)
+
+[node name="Spike3" parent="." unique_id=2109905375 instance=ExtResource("4_1y8me")]
+position = Vector2(1008, 304)
+
+[node name="Spike4" parent="." unique_id=2101216460 instance=ExtResource("4_1y8me")]
+position = Vector2(1520, 304)
+
+[node name="Spike5" parent="." unique_id=1229636177 instance=ExtResource("4_1y8me")]
+position = Vector2(1552, 304)

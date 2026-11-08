@@ -2,13 +2,12 @@ extends CharacterBody2D
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -450.0
+const FALL_LIMIT = 700.0
 var gravity = ProjectSettings.get_setting("physics/2d/default_gravity")
 var was_in_air = false
 
 @onready var sprite = $Sprite2D
-
-func _ready():
-	print("player script running")
+@onready var base_scale = sprite.scale
 
 func _physics_process(delta):
 	if not is_on_floor():
@@ -18,15 +17,16 @@ func _physics_process(delta):
 		was_in_air = false
 		_land_squash()
 
-	if Input.is_action_just_pressed("jump"):
-		print("jump pressed, on floor: ", is_on_floor())
-		if is_on_floor():
-			velocity.y = JUMP_VELOCITY
+	if Input.is_action_just_pressed("jump") and is_on_floor():
+		velocity.y = JUMP_VELOCITY
 
 	velocity.x = SPEED
 	move_and_slide()
 
+	if global_position.y > FALL_LIMIT:
+		get_tree().call_deferred("reload_current_scene")
+
 func _land_squash():
 	var tween = create_tween()
-	tween.tween_property(sprite, "scale", Vector2(1.25, 0.75), 0.06)
-	tween.tween_property(sprite, "scale", Vector2(1, 1), 0.12)
+	tween.tween_property(sprite, "scale", base_scale * Vector2(1.25, 0.75), 0.06)
+	tween.tween_property(sprite, "scale", base_scale, 0.12)
