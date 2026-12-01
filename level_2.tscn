@@ -18,6 +18,9 @@ tile_size = Vector2i(32, 32)
 physics_layer_0/collision_layer = 1
 sources/1 = SubResource("TileSetAtlasSource_5hph3")
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_1y8me"]
+load_path = "res://.godot/imported/bg_corridor.png-cdbed076508133a711fd066e82a7e285.ctex"
+
 [node name="Level2" type="Node2D" unique_id=1985818956]
 
 [node name="Ground" type="TileMapLayer" parent="." unique_id=556486738]
@@ -45,3 +48,11 @@ position = Vector2(1520, 304)
 
 [node name="Spike5" parent="." unique_id=1229636177 instance=ExtResource("4_1y8me")]
 position = Vector2(1552, 304)
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1591798684]
+z_index = -10
+texture_repeat = 2
+position = Vector2(1000, 204)
+texture = SubResource("CompressedTexture2D_1y8me")
+region_enabled = true
+region_rect = Rect2(0, 0, 2400, 648)

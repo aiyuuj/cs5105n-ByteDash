@@ -50,7 +50,7 @@ git push -u origin main
 
 \---
 
-### Week 2 — \Gameplay Mechanics & Game Feel
+### Week 2 — Gameplay Mechanics & Game Feel
 
 **Core mechanic:** The player auto-runs and jumps to dodge obstacles.
 
@@ -89,9 +89,26 @@ git push -u origin main
 
 ![Level 2](screenshots/week3-level2.png)
 
-### Week 4 — \[Title]
+### Week 4 — Art, Animation & Particles
 
-*(To be added)*
+**What I did:**
+
+- Added an `AnimationPlayer` to the Player with two animations: `run` (looping bob) and `jump` (a spin), triggered from `player.gd` based on whether the player is on the floor.
+- Added a `CPUParticles2D` dust burst that fires when the player lands, alongside the squash-and-stretch.
+- Generated one AI background and integrated it into both levels.
+
+**AI-generated asset:**
+
+- **Tool:** [Canva Magic Media / Layer.ai]
+- **Prompt:** "[your final prompt]"
+- **Editing:** cropped and resized to 1152x648 in [editor], [recolored darker], imported into Godot and tiled across the level with a `Sprite2D` region and texture repeat.
+- **Ownership:** I iterated on the prompt [N] times to fit the glitchy digital theme of ByteDash and I can explain every step of how it was made and used.
+
+**Evidence:**
+
+![Jump animation](screenshots/week4-jump.png)
+
+![Landing dust](screenshots/week4-dust.png)
 
 ### Week 5 — \[Title]
 
