@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://d16pq1jpdwgnl"]
+
+[ext_resource type="Script" uid="uid://xu58738g5tsc" path="res://enemy.gd" id="1_4gyqm"]
+[ext_resource type="Texture2D" uid="uid://bs6hm7qaxt08b" path="res://enemy.png" id="2_qi2p4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_emg6i"]
+size = Vector2(28, 28)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_emg6i"]
+radius = 220.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cdo20"]
+size = Vector2(32, 30)
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1321490673]
+collision_layer = 2
+script = ExtResource("1_4gyqm")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=67514460]
+texture = ExtResource("2_qi2p4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2042317353]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_emg6i")
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=1571798664]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=192165056]
+shape = SubResource("CircleShape2D_emg6i")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1970714766]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=182712014]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_cdo20")

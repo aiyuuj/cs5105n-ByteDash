@@ -131,9 +131,27 @@ git push -u origin main
 
 ![HUD in play](screenshots/week5-hud.png)
 
-### Week 6 — \[Title]
+### Week 6 — AI & Enemies
 
-*(To be added)*
+**Enemy behavior:** The Glitch Bug patrols back and forth. When the player enters its detection radius it chases, and when it gets close it attacks: it freezes and flashes red as a warning, then lunges. Touching it kills the player, but landing on top of it defeats it.
+
+**Finite state machine:** `PATROL → CHASE → ATTACK → (CHASE or PATROL)`, implemented with an `enum` and a `match` statement in `enemy.gd`. Detection uses an `Area2D` with a circle shape, and a second `Area2D` hitbox handles contact.
+
+**Level progression:** Level 1 has one enemy, Level 2 has two.
+
+**What the AI drafted vs. what I did:**
+
+- *AI-drafted:* the overall FSM structure (enum, match, state transitions), the detection and hitbox signal handlers, and the stomp check.
+- *My changes:* None so far as the game executed smoothly.
+- *Bugs found and fixed:* The enemy blocking the player until I set its collision layer/mask.
+
+**Pathfinding note:** The level is a flat side-scroller, so the enemy moves toward the player along the ground (x direction) instead of using a navigation mesh.
+
+**Evidence:**
+
+![Enemy chasing](screenshots/week6-chase.png)
+
+![State changes in the Output panel](screenshots/week6-states.png)
 
 ### Week 7 — \[Title]
 
