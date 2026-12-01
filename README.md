@@ -153,9 +153,29 @@ git push -u origin main
 
 ![State changes in the Output panel](screenshots/week6-states.png)
 
-### Week 7 — \[Title]
+### Week 7 — Juice, Save/Load & Optimization
 
-*(To be added)*
+**Juice:**
+
+- Screen shake on landing (small) and on stomping an enemy (large), done by tweening the `Camera2D` offset.
+- Hit-stop: stomping an enemy briefly freezes the game via `Engine.time_scale`.
+- Tweened UI: the HUD swells on a stomp, and the menu title pulses in a loop.
+
+**Save/Load:** Progress is saved to `user://savegame.json` with `FileAccess` and `JSON`: current level, deaths and stomps. The file is written whenever a level starts and read back when the game launches, and a **Continue** button on the main menu resumes from the saved level. **Start** begins a fresh game and overwrites the save.
+
+**Optimization:** I profiled about 30 seconds of play with the Godot profiler (Average Time, Self). Frame time was about 0.8 ms, and all script functions together cost only 0.06 ms, so the game was already light. The script functions in the list were the enemies' `_physics_process` and `_do_patrol` (called every frame for both enemies even when they were far off-screen), plus the player's `_physics_process` and the HUD's `_process`. I added a `VisibleOnScreenEnabler2D` to the enemy scene, which pauses an enemy while it is off-screen. In the second profile the enemy `_physics_process` and `_do_patrol` entries no longer appear while the enemies are off-screen, and total script time dropped from 0.06 ms to 0.05 ms. Overall frame time varied between runs (0.79 to 0.93 ms) because of rendering, so the real benefit is that off-screen enemies now cost nothing, which will matter as more enemies are added.
+
+**Second playtest:** My classmate didn't know Space jumps, so I added the key to the HUD.
+
+**Evidence:**
+
+![Menu with Continue enabled](screenshots/week7-continue.png)
+
+![Save file contents](screenshots/week7-savefile.png)
+
+![Profiler before](screenshots/week7-profiler-before.png)
+
+![Profiler after](screenshots/week7-profiler.png)
 
 ### Week 8 — \[Title]
 

@@ -33,3 +33,6 @@ shape = SubResource("CircleShape2D_emg6i")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=182712014]
 position = Vector2(0, 1)
 shape = SubResource("RectangleShape2D_cdo20")
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=747320182]
+rect = Rect2(-16, -16, 32, 32)

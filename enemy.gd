@@ -112,12 +112,15 @@ func _on_hitbox_body_entered(body):
 		return
 	if body.velocity.y > 0 and body.global_position.y < global_position.y - 6:
 		body.velocity.y = -300.0   # bounce the player
+		body.shake(8.0, 0.25)      # juice: screen shake
 		_defeat()
 	else:
 		Game.player_died()
 
 func _defeat():
+	Game.stomps += 1
 	Game.play_sfx("goal")
+	Game.hit_stop(0.08)            # juice: brief freeze on impact
 	set_physics_process(false)
 	hitbox.set_deferred("monitoring", false)
 	var tween = create_tween()
