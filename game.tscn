@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://08kcdsrky42d"]
+
+[ext_resource type="Script" uid="uid://cye7ov8fxkalv" path="res://game.gd" id="1_ryrav"]
+[ext_resource type="AudioStream" uid="uid://bbah4tqpcqd0g" path="res://music.wav" id="2_eow3j"]
+[ext_resource type="AudioStream" uid="uid://bcq2til0s6rrx" path="res://jump.wav" id="3_j5wjh"]
+[ext_resource type="AudioStream" uid="uid://bdntuldosya6m" path="res://land.wav" id="4_vef74"]
+[ext_resource type="AudioStream" uid="uid://duc2nylkef71w" path="res://hit.wav" id="5_hve3p"]
+[ext_resource type="AudioStream" uid="uid://cj1rkixxdv0kp" path="res://goal.wav" id="6_mfdv2"]
+
+[node name="Game" type="Node" unique_id=196672852]
+script = ExtResource("1_ryrav")
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=403927090]
+stream = ExtResource("2_eow3j")
+bus = &"Music"
+
+[node name="Jump" type="AudioStreamPlayer" parent="." unique_id=1976606865]
+stream = ExtResource("3_j5wjh")
+bus = &"SFX"
+
+[node name="Land" type="AudioStreamPlayer" parent="." unique_id=33061831]
+stream = ExtResource("4_vef74")
+bus = &"SFX"
+
+[node name="Hit" type="AudioStreamPlayer" parent="." unique_id=1882665315]
+stream = ExtResource("5_hve3p")
+bus = &"SFX"
+
+[node name="Goal" type="AudioStreamPlayer" parent="." unique_id=1093881161]
+stream = ExtResource("6_mfdv2")
+bus = &"SFX"

@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://uj7k25sneuj1" path="res://player.tscn" id="2_ihfcg"]
 [ext_resource type="PackedScene" uid="uid://cc1owercyqid" path="res://goal.tscn" id="3_rka8t"]
 [ext_resource type="PackedScene" uid="uid://di447cd8na30p" path="res://spike.tscn" id="4_ihfcg"]
+[ext_resource type="PackedScene" uid="uid://cipbrb8rys2x" path="res://hud.tscn" id="5_rka8t"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5hph3"]
 texture = ExtResource("1_hn12h")
@@ -47,3 +48,5 @@ position = Vector2(1000, 204)
 texture = SubResource("CompressedTexture2D_ihfcg")
 region_enabled = true
 region_rect = Rect2(0, 0, 2400, 648)
+
+[node name="HUD" parent="." unique_id=1506644862 instance=ExtResource("5_rka8t")]

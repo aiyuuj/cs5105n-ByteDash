@@ -110,9 +110,26 @@ git push -u origin main
 
 ![Landing dust](screenshots/week4-dust.png)
 
-### Week 5 — \[Title]
+### Week 5 — UI/UX & Audio
 
-*(To be added)*
+**What I did:**
+
+- Built a `CanvasLayer` HUD showing a live timer and death counter, with restart (R) and back-to-menu (Esc) keys.
+- Added a main menu with Start, Large Text and Quit buttons, and set it as the project's main scene.
+- Added music and four sound effects (jump, land, hit, goal), routed through separate `Music` and `SFX` audio buses and balanced the levels.
+- Used an autoload script (`Game`) so the music keeps playing through scene reloads and the death counter persists.
+
+**Audio:** All sounds were generated programmatically with a Python synth script (square/triangle waves and noise) with AI assistance.
+
+**Accessibility feature:** A Large Text toggle in the main menu enlarges the menu and HUD text; the HUD text also has an outline for contrast.
+
+**Playtest:** My Brother, Anthony, played my game for around 5 minutes and did not struggle with anything at all.
+
+**Evidence:**
+
+![Main menu](screenshots/week5-menu.png)
+
+![HUD in play](screenshots/week5-hud.png)
 
 ### Week 6 — \[Title]
 

@@ -5,6 +5,7 @@ const JUMP_VELOCITY = -450.0
 const FALL_LIMIT = 700.0
 var gravity = ProjectSettings.get_setting("physics/2d/default_gravity")
 var was_in_air = false
+var air_time = 0.0
 
 @onready var sprite = $Sprite2D
 @onready var anim = $AnimationPlayer
@@ -18,20 +19,25 @@ func _physics_process(delta):
 	if not is_on_floor():
 		velocity.y += gravity * delta
 		was_in_air = true
+		air_time += delta
 	elif was_in_air:
 		was_in_air = false
 		anim.play("run")
+		if air_time > 0.3:
+			Game.play_sfx("land")
+		air_time = 0.0
 		_land_effects()
 
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
 		anim.play("jump")
+		Game.play_sfx("jump")
 
 	velocity.x = SPEED
 	move_and_slide()
 
 	if global_position.y > FALL_LIMIT:
-		get_tree().call_deferred("reload_current_scene")
+		Game.player_died()
 
 func _land_effects():
 	dust.restart()

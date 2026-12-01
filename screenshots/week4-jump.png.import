@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnqwdc06viic6"
-path="res://.godot/imported/week4-dust.png-183c99c2a58c5e723d932519919ca995.ctex"
+uid="uid://bokn0vgqbpfad"
+path="res://.godot/imported/week4-jump.png-16e331359967e1a346a21e156142bcef.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://week4-dust.png"
-dest_files=["res://.godot/imported/week4-dust.png-183c99c2a58c5e723d932519919ca995.ctex"]
+source_file="res://screenshots/week4-jump.png"
+dest_files=["res://.godot/imported/week4-jump.png-16e331359967e1a346a21e156142bcef.ctex"]
 
 [params]
 

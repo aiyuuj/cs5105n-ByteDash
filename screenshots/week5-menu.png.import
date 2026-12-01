@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bqm1hi8w5g8q0"
-path="res://.godot/imported/week4-jump.png-f8612f90a32f76fed212f9aed3af720f.ctex"
+uid="uid://bnmh2m8fgnuxx"
+path="res://.godot/imported/week5-menu.png-05094eadd570d22dfe2e5bd1c9580d71.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://week4-jump.png"
-dest_files=["res://.godot/imported/week4-jump.png-f8612f90a32f76fed212f9aed3af720f.ctex"]
+source_file="res://screenshots/week5-menu.png"
+dest_files=["res://.godot/imported/week5-menu.png-05094eadd570d22dfe2e5bd1c9580d71.ctex"]
 
 [params]
 

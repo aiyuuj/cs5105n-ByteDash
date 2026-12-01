@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://uj7k25sneuj1" path="res://player.tscn" id="2_1y8me"]
 [ext_resource type="PackedScene" uid="uid://cc1owercyqid" path="res://goal.tscn" id="3_n7ypv"]
 [ext_resource type="PackedScene" uid="uid://di447cd8na30p" path="res://spike.tscn" id="4_1y8me"]
+[ext_resource type="PackedScene" uid="uid://cipbrb8rys2x" path="res://hud.tscn" id="5_n7ypv"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5hph3"]
 texture = ExtResource("1_xdadj")
@@ -32,7 +33,7 @@ position = Vector2(64, 288)
 
 [node name="Goal" parent="." unique_id=933286008 instance=ExtResource("3_n7ypv")]
 position = Vector2(1800, 288)
-next_scene = "uid://bo64j6alspul3"
+next_scene = "uid://cs0tsymsf0n8e"
 
 [node name="Spike" parent="." unique_id=783921927 instance=ExtResource("4_1y8me")]
 position = Vector2(400, 304)
@@ -56,3 +57,5 @@ position = Vector2(1000, 204)
 texture = SubResource("CompressedTexture2D_1y8me")
 region_enabled = true
 region_rect = Rect2(0, 0, 2400, 648)
+
+[node name="HUD" parent="." unique_id=1506644862 instance=ExtResource("5_n7ypv")]

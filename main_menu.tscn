@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://cs0tsymsf0n8e"]
+
+[ext_resource type="Script" uid="uid://x3vpldgle3fr" path="res://main_menu.gd" id="1_06t4h"]
+
+[node name="MainMenu" type="Control" unique_id=2132693847]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_06t4h")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1074353232]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1028194194]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1777158428]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="CenterContainer/VBoxContainer" unique_id=2073326874]
+layout_mode = 2
+text = "ByteDash"
+
+[node name="StartButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1676098324]
+custom_minimum_size = Vector2(240, 56)
+layout_mode = 2
+text = "Start"
+
+[node name="LargeTextCheck" type="CheckButton" parent="CenterContainer/VBoxContainer" unique_id=1179137858]
+custom_minimum_size = Vector2(240, 56)
+layout_mode = 2
+text = "Large Text"
+
+[node name="QuitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1485283591]
+custom_minimum_size = Vector2(240, 56)
+layout_mode = 2
+text = "Quit"
