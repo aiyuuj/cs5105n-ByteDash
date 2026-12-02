@@ -63,6 +63,10 @@ git push -u origin main
 
 **Issues encountered:** The player fell through the floor because its collision shape was offset from the sprite. Fixed by resetting the shape's position to 0,0. The jump also didn't register until I bound a key to the `jump` action in the Input Map.
 
+**Evidence:**
+
+![Week 2 gameplay](screenshots/Week%202.png)
+
 ### Week 3 — Level Design
 
 **What I did:**
@@ -99,10 +103,10 @@ git push -u origin main
 
 **AI-generated asset:**
 
-- **Tool:** [Canva Magic Media / Layer.ai]
-- **Prompt:** "[your final prompt]"
-- **Editing:** cropped and resized to 1152x648 in [editor], [recolored darker], imported into Godot and tiled across the level with a `Sprite2D` region and texture repeat.
-- **Ownership:** I iterated on the prompt [N] times to fit the glitchy digital theme of ByteDash and I can explain every step of how it was made and used.
+- **Tool:** Layer.ai
+- **Prompt:** "pixel art glitchy digital corridor background, dark navy with cyan circuit lines and neon accents, side-scrolling game, wide panorama, horizontally seamless, no characters, no text"
+- **Editing:** cropped and resized to 1152x648 in paint, colored it darker, imported into Godot and tiled across the level with a `Sprite2D` region and texture repeat.
+- **Ownership:** I iterated on the prompt 2 times to fit the glitchy digital theme of ByteDash and I can explain every step of how it was made and used.
 
 **Evidence:**
 
@@ -177,18 +181,28 @@ git push -u origin main
 
 ![Profiler after](screenshots/week7-profiler.png)
 
-### Week 8 — \[Title]
+### Week 8 — Multi-Platform Export & Team Git
 
-*(To be added)*
+**Platforms exported:**
 
-## Repository Structure
+- **Windows PC:** `builds/windows/ByteDash.exe` (single file, PCK embedded).
+- **Web (HTML5):** `builds/web/index.html`, tested through a local server.
 
-```
-.
-├── project.godot
-├── scenes/
-├── scripts/
-├── assets/
-├── screenshots/
-└── README.md
-```
+**Platform-specific tweaks:**
+
+- Added an on-screen `TouchScreenButton` jump button that only appears on touch devices.
+- Hid the Quit button when running in a browser (`OS.has_feature("web")`), since a web page can't close itself.
+- Set the stretch mode to `canvas_items` and the orientation to landscape so the game scales to different screens.
+
+**Export gotchas I ran into:** The first export went to the project root by mistake, the large files needed Git LFS, browsers need a local server to run the Web build
+
+**Team Git practice:** https://github.com/aiyuuj/git-practice
+I created two branches (`feature-runner` and `feature-puzzle`) that edited the same line of `team.txt`. I opened and merged a pull request for the first one, which made the second pull request conflict. I resolved the conflict locally by pulling `main` into my branch, editing out the conflict markers, and committing the merge, then merged the second pull request.
+
+**Evidence:**
+
+![Windows build running](screenshots/week8-windows.png)
+
+![Web build running](screenshots/week8-web.png)
+
+![Merged pull requests](screenshots/week8-prs.png)
