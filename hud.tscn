@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cipbrb8rys2x"]
 
 [ext_resource type="Script" uid="uid://dts3ju4quhudj" path="res://hud.gd" id="1_37p78"]
+[ext_resource type="Texture2D" uid="uid://dltt2nevid0tg" path="res://jump_button.png" id="2_64ctp"]
 
 [node name="HUD" type="CanvasLayer" unique_id=1506644862]
 script = ExtResource("1_37p78")
@@ -11,3 +12,9 @@ offset_top = 12.0
 offset_right = 56.0
 offset_bottom = 35.0
 theme_override_constants/outline_size = 4
+
+[node name="JumpButton" type="TouchScreenButton" parent="." unique_id=1591700144]
+position = Vector2(990, 490)
+texture_normal = ExtResource("2_64ctp")
+action = "jump"
+visibility_mode = 1

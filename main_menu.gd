@@ -13,6 +13,8 @@ func _ready():
 	continue_button.pressed.connect(_on_continue)
 	text_check.toggled.connect(_on_large_text_toggled)
 	quit_button.pressed.connect(func(): get_tree().quit())
+	if OS.has_feature("web"):
+		quit_button.hide()
 	title.add_theme_font_size_override("font_size", 64)
 	_apply_text_size()
 	start_button.grab_focus()
